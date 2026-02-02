@@ -1,0 +1,14 @@
+*{ box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body{
+  background: url(./assets/lixin.jpg) no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+}
+
+#app {
+  padding-top: 120px; /* 为固定导航栏留出空间 */
+}
