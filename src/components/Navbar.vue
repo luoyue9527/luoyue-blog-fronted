@@ -277,7 +277,7 @@ const headerClasses = computed(() => ({
     </div>
 
     <!-- 导航菜单 -->
-    <nav class="nav" aria-label="主导航">
+     <nav class="nav" aria-label="主导航">
       <router-link
         v-for="item in navItems"
         :key="item.name"
